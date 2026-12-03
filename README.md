@@ -49,16 +49,18 @@ Aspiring Data Analyst | Business Intelligence | Data Visualization
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=theeayushkumar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theeayushkumar&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=theeayushkumar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=theeayushkumar&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=theeayushkumar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
+
 
 ## 🤝 Connect With Me
 
